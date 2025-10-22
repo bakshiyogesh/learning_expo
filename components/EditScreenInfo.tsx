@@ -22,7 +22,7 @@ export default function EditScreenInfo({ path }: { path: string }) {
           style={[styles.codeHighlightContainer, styles.homeScreenFilename]}
           darkColor="rgba(255,255,255,0.05)"
           lightColor="rgba(0,0,0,0.05)">
-          <MonoText>{path}</MonoText>
+          {/* <MonoText>{path}</MonoText> */}
         </View>
 
         <Text
@@ -34,13 +34,14 @@ export default function EditScreenInfo({ path }: { path: string }) {
       </View>
 
       <View style={styles.helpContainer}>
-        <ExternalLink
-          style={styles.helpLink}
-          href="https://docs.expo.io/get-started/create-a-new-app/#opening-the-app-on-your-phonetablet">
+        {/* <ExternalLink */}
+          {/* style={styles.helpLink} */}
+          {/* // href="https://docs.expo.io/get-started/create-a-new-app/#opening-the-app-on-your-phonetablet"> */}
+          
           <Text style={styles.helpLinkText} lightColor={Colors.light.tint}>
-            Tap here if your app doesn't automatically update after making changes
+            No babe
           </Text>
-        </ExternalLink>
+        {/* </ExternalLink> */}
       </View>
     </View>
   );
@@ -67,6 +68,8 @@ const styles = StyleSheet.create({
     marginTop: 15,
     marginHorizontal: 20,
     alignItems: 'center',
+    display:"flex",
+    flexWrap:"wrap"
   },
   helpLink: {
     paddingVertical: 15,
